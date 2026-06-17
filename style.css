@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fdfdfd;
+  color: #333;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  font-size: 20px;
+  color: #c46d5e;
+}
+
+nav a {
+  text-decoration: none;
+  color: #666;
+  margin-left: 15px;
+}
+
+nav a:hover, 
+nav a.active {
+  color: #c46d5e;
+}
+
+.page-title {
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.controls input, 
+.controls select {
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+.controls input {
+  flex-grow: 1;
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.category {
+  font-size: 11px;
+  background: #eee;
+  padding: 2px 5px;
+  align-self: flex-start;
+  margin-bottom: 10px;
+}
+
+.card-info h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 16px;
+  color: #c46d5e;
+  margin: auto 0 10px 0;
+}
+
+.btn {
+  text-decoration: none;
+  text-align: center;
+  border: 1px solid #c46d5e;
+  color: #c46d5e;
+  padding: 6px;
+  display: block;
+}
+
+.btn:hover {
+  background: #c46d5e;
+  color: white;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 30px;
+}
+
+.page-btn {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.page-btn:hover:not(.disabled) {
+  border-color: #c46d5e;
+  color: #c46d5e;
+}
+
+.page-btn.active {
+  background: #c46d5e;
+  color: white;
+  border-color: #c46d5e;
+}
+
+.page-btn.disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+@media (max-width: 768px) {
+  .catalog {
+    grid-template-columns: 1fr;
+  }
+}

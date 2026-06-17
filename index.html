@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мастерская рукоделия</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Мастерская</div>
+        <nav>
+            <a href="index.html" class="active">Каталог</a>
+            <a href="#">Пример товара</a> 
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Наши товары и мастер-классы</h1>
+
+        <section class="controls">
+            <input type="text" id="searchInput" placeholder="Поиск по названием...">
+            <select id="sortSelect">
+                <option value="default">Сортировка по умолчанию</option>
+                <option value="price-asc">Сначала дешевые</option>
+                <option value="price-desc">Сначала дорогие</option>
+                <option value="name">По алфавиту</option>
+            </select>
+        </section>
+
+        <section class="catalog" id="catalog">
+            
+            <div class="card" data-price="1200" data-name="Плетёная корзина">
+                <img src="images/basket.jpg" alt="Плетёная корзина">
+                <div class="card-info">
+                    <span class="category">Товар</span>
+                    <h3>Плетёная корзина из лозы</h3>
+                    <p class="price">1 200 ₽</p>
+                    <a href="#" class="btn">Подробнее</a>
+                </div>
+            </div>
+
+            <div class="card" data-price="850" data-name="Вязаная игрушка">
+                <img src="images/toy.jpg" alt="Вязаная игрушка">
+                <div class="card-info">
+                    <span class="category">Товар</span>
+                    <h3>Вязаная игрушка "Зайка"</h3>
+                    <p class="price">850 ₽</p>
+                    <a href="#" class="btn">В корзину</a>
+                </div>
+            </div>
+
+            <div class="card" data-price="600" data-name="Декоративная свеча">
+                <img src="images/candle.jpg" alt="Декоративная свеча">
+                <div class="card-info">
+                    <span class="category">Товар</span>
+                    <h3>Декоративная соевая свеча</h3>
+                    <p class="price">600 ₽</p>
+                    <a href="#" class="btn">В корзину</a>
+                </div>
+            </div>
+
+            <div class="card" data-price="1500" data-name="Набор для вышивания">
+                <img src="images/embroidery.jpg" alt="Набор для вышивания">
+                <div class="card-info">
+                    <span class="category">Товар</span>
+                    <h3>Набор для вышивания крестиком</h3>
+                    <p class="price">1 500 ₽</p>
+                    <a href="#" class="btn">В корзину</a>
+                </div>
+            </div>
+
+            <div class="card" data-price="2500" data-name="Мастер-класс: Вязание игрушек">
+                <img src="images/mk-knitting.jpg" alt="МК Вязание">
+                <div class="card-info">
+                    <span class="category mk">Мастер-класс</span>
+                    <h3>МК: Вязание игрушек для новичков</h3>
+                    <p class="price">2 500 ₽</p>
+                    <a href="#" class="btn">Записаться</a>
+                </div>
+            </div>
+
+            <div class="card" data-price="3000" data-name="Мастер-класс: Плетение корзин">
+                <img src="images/mk-basket.jpg" alt="МК Плетение корзин">
+                <div class="card-info">
+                    <span class="category mk">Мастер-класс</span>
+                    <h3>МК: Плетение интерьерных корзин</h3>
+                    <p class="price">3 000 ₽</p>
+                    <a href="#" class="btn">Записаться</a>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="pagination">
+            <button class="page-btn disabled">Назад</button>
+            <button class="page-btn active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn">3</button>
+            <button class="page-btn">Вперед</button>
+        </section>
+
+    </main>
+
+</body>
+</html>
