@@ -243,6 +243,53 @@ nav a.active {
   border-radius: 8px;
 }
 
+.add-review-form {
+  margin-top: 40px;
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.add-review-form h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #333;
+}
+
+.add-review-form input,
+.add-review-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.add-review-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.submit-review-btn {
+  background: white;
+  border: 1px solid #c46d5e;
+  color: #c46d5e;
+  padding: 8px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.2s;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.submit-review-btn:hover {
+  background: #c46d5e;
+  color: white;
+}
+
 @media (max-width: 768px) {
   .catalog {
     grid-template-columns: 1fr;
