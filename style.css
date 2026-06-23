@@ -14,6 +14,7 @@ body {
 .container {
   max-width: 1100px;
   margin: 0 auto;
+  margin-top: 40px;
 }
 
 header {
@@ -288,6 +289,75 @@ nav a.active {
 .submit-review-btn:hover {
   background: #c46d5e;
   color: white;
+}
+
+.about-text h3 {
+  margin-bottom: 35px;
+  color: #c46d5e;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.section-title {
+  margin: 50px 0 20px;
+  text-align: center;
+  color: #333;
+}
+
+.features-grid {
+  min-height: auto;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 25px 15px;
+  justify-content: center;
+}
+
+.feature-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.feature-card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contacts-block {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.contacts-block h3 {
+  margin-bottom: 25px;
+  color: #c46d5e;
+  font-size: 20px;
+}
+
+.contacts-block p {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.contacts-block .email {
+  margin-bottom: 30px;
+}
+
+.btn-large {
+  text-decoration: none;
+  font-size: 16px;
+  padding: 10px 25px;
 }
 
 @media (max-width: 768px) {
